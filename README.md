@@ -34,3 +34,27 @@ I used Georgia for headings and Arial for the main text to keep the website simp
 Wireframes for all four pages: Home, Rules of Chess, About Us and Book a Lesson.
 
 ![Website wireframes](wireframes/silent-gambit-wireframes.png)
+
+## Testing
+
+| Test | Result | Changes |
+|---|---|---|
+| HTML structure | Passed | Fixed navigation in rules.html |
+| CSS structure | Passed | None |
+| Navigation links | Passed source check | Fixed header |
+| Image paths | Passed | None |
+| Image alt text | Passed | None |
+| Form labels | Passed | None |
+| Club name | Old name in about.html | Pending |
+| W3C HTML Validator | Pending | |
+| W3C CSS Validator | Pending | |
+| WAVE Accessibility | Pending | |
+| Google Chrome | Pending | |
+| Safari | Pending | |
+| Mobile phone | Pending | |
+
+## Live Website
+
+The website is hosted on GitHub Pages.
+
+https://pirate13.github.io/ivory-ebony/
