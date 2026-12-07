@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Lesson | The Black Notebook</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <a class="logo" href="index.html">♞ The Black Notebook</a>
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="rules.html">Rules of Chess</a>
+            <a href="about.html">About Us</a>
+            <a href="booking.html" aria-current="page">Book a Lesson</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Book a Lesson</h1>
+
+        <section>
+            <h2>Meet our teachers</h2>
+            <p>These are example teacher profiles for our fictional club.</p>
+            <div class="cards">
+
+                <article>
+                    <img class="piece" src="images/knight.svg" alt="Knight symbol">
+                    <h3>Alex Morgan</h3>
+                    <p>Beginner lessons and basic rules.</p>
+                    <p>€20 per hour</p>
+                </article>
+
+                <article>
+                    <img class="piece" src="images/bishop.svg" alt="Bishop symbol">
+                    <h3>Daniel Reed</h3>
+                    <p>Openings and middle game strategy.</p>
+                    <p>€25 per hour</p>
+                </article>
+
+                <article>
+                    <img class="piece" src="images/rook.svg" alt="Rook symbol">
+                    <h3>Emma Clarke</h3>
+                    <p>Tactics and endgame practice.</p>
+                    <p>€25 per hour</p>
+                </article>
+            </div>
+        </section>
+
+        <section>
+            <h2>Lesson request</h2>
+            <p>This is a demonstration form. No booking is sent or saved. Please use example details.</p>
+
+            <form action="booking.html" method="get">
+
+                <label for="name">Your name</label>
+                <input id="name" type="text" required>
+
+                <label for="email">Email</label>
+                <input id="email" type="email" required>
+
+                <label for="teacher">Choose a teacher</label>
+                <select id="teacher" required>
+                    <option value="">Select a teacher</option>
+                    <option>Alex Morgan</option>
+                    <option>Daniel Reed</option>
+                    <option>Emma Clarke</option>
+                </select>
+
+                <label for="level">Your level</label>
+                <select id="level" required>
+                    <option value="">Select your level</option>
+                    <option>Beginner</option>
+                    <option>Intermediate</option>
+                    <option>Advanced</option>
+                </select>
+
+                <label for="date">Preferred date</label>
+                <input id="date" type="date" required>
+                <button type="submit">Test booking form</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Ivory &amp; Ebony Chess Club</p>
+    </footer>
+</body>
+</html>
